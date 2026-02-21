@@ -1,0 +1,17 @@
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/Main.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/factory/ProductFactory.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/model/Clothing.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/model/Electronics.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/model/Food.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/model/Product.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/observer/EmailNotifier.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/observer/LogNotifier.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/observer/OrderObserver.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/observer/OrderSubject.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/observer/SMSNotifier.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/service/OrderService.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/strategy/BlackFridayPricing.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/strategy/BulkPricing.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/strategy/MemberPricing.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/strategy/PricingStrategy.java
+/Users/marianacarrenorangel/NetBeansProjects/ecommerce-patterns/src/main/java/strategy/RegularPricing.java
